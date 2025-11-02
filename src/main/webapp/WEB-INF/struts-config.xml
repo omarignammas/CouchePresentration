@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts-config PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 1.3//EN"
+        "http://struts.apache.org/dtds/struts-config_1_3.dtd">
+
+<struts-config>
+
+
+    <form-beans>
+
+        <form-bean name="etudiantForm"
+                   type="ma.gov.emsi.etudiant.presentation.struts1.EtudiantForm"/>
+    </form-beans>
+
+
+    <action-mappings>
+
+        <action path="/ajouter"
+                type="ma.gov.emsi.etudiant.presentation.struts1.AjoutEtudiant"
+                name="etudiantForm"
+                scope="request"
+                validate="false">
+            <forward name="success" path="/vues/accueil.jsp"/>
+            <forward name="error" path="/vues/accueil.jsp"/>
+        </action>
+
+        <action path="/rechercher"
+                type="ma.gov.emsi.etudiant.presentation.struts1.RechEtudiant"
+                name="etudiantForm"
+                scope="request"
+                validate="false">
+            <forward name="success" path="/vues/accueil.jsp"/>
+            <forward name="error" path="/vues/accueil.jsp"/>
+        </action>
+
+        <action path="/supprimer"
+                type="ma.gov.emsi.etudiant.presentation.struts1.SupEtudiant"
+                name="etudiantForm"
+                scope="request"
+                validate="false">
+            <forward name="success" path="/vues/accueil.jsp"/>
+            <forward name="error" path="/vues/accueil.jsp"/>
+        </action>
+
+    </action-mappings>
+
+
+    <message-resources parameter="ApplicationResources"/>
+
+</struts-config>
